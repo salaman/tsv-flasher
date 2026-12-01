@@ -4,8 +4,10 @@ import type { FirmwareBuild } from "../../shared/catalog";
 import { Button } from "../components/ui/button";
 import { RadioGroup, RadioGroupItem } from "../components/ui/radio-group";
 
+const buildDateFormatter = new Intl.DateTimeFormat(undefined, { dateStyle: "medium" });
+
 function BuildOption({ build }: { build: FirmwareBuild }) {
-  const date = build.builtAt.slice(0, 10);
+  const date = buildDateFormatter.format(new Date(build.builtAt));
 
   return (
     <label className="hover:bg-accent/50 has-[[data-state=checked]]:border-primary flex cursor-pointer items-start gap-3 rounded-lg border p-4">
@@ -57,7 +59,7 @@ export default function BuildSelector({ newest, older, selectedId, onSelect }: B
               Older builds
               {selectedOlder && (
                 <span className="text-muted-foreground group-data-[state=open]:hidden">
-                  ({selectedOlder.builtAt.slice(0, 10)} selected)
+                  ({buildDateFormatter.format(new Date(selectedOlder.builtAt))} selected)
                 </span>
               )}
             </Button>
