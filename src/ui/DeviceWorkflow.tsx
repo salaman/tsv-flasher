@@ -115,8 +115,13 @@ function ConnectionStep({ state }: StepProps) {
     <>
       <h2 id="step-title">Connect & verify</h2>
       <p>
-        To enter EDL, power the device off, hold both volume buttons, then power it on while holding
-        them. Connect USB and select <code>QUSB__BULK</code>.
+        Unplug the power adapter. Hold <strong>both volume buttons</strong> while plugging the
+        original power adapter back in. <strong>The screen should stay black in EDL.</strong>
+      </p>
+      <p>
+        Connect the device to your computer with a USB data cable. Click{" "}
+        <strong>Connect device</strong> and look for <code>QUSB__BULK</code> in the browser's USB
+        chooser.
       </p>
 
       <ConnectionChecks

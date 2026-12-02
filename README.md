@@ -21,9 +21,11 @@ A WebUSB installer for [LineageOS on the Lenovo ThinkSmart View CD-18781Y](https
 
 1. **Image:** the newest build is selected by default. Expand **Older builds** if
    you want to install an earlier version.
-2. **Connect & verify:** enter fresh EDL by powering off, holding both volume
-   buttons, then powering on while holding them. Connect USB, select `QUSB__BULK`
-   (`05c6:9008`), and let the installer verify hardware, storage and GPT.
+2. **Connect & verify:** unplug the power adapter. Hold **both volume buttons**
+   while plugging the original power adapter back in. **The screen should stay
+   black in EDL.** Connect a USB data cable to your computer, click **Connect
+   device**, and select `QUSB__BULK` (`05c6:9008`) in the browser's USB chooser.
+   The installer verifies hardware, storage and GPT.
 3. **Backup:** choose what to save, then **Back up** to a folder. All six supported
    image partitions and GPT are selected by default. **Skip backup** is explicit.
 4. **Flash:** review the partition choices, confirm the overwrite, and click
